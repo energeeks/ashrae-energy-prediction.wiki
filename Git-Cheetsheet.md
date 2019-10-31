@@ -8,7 +8,8 @@ Befehl | Erklärung
 `git add ordnername/dateiname` | Fügt die Datei der Staging Area hinzu, sodass diese mit in den nächsten Commit kommt
 `git add .` | Fügt alle Dateien der Staging Area hinzu, sodass diese mit in den nächsten Commit kommen
 `git checkout ordnername/dateiname` | "Unstaged" die Datei aus der Staging Area
-`git checkout .` | "Unstaged" alle Dateien aus der Staging Area
+`git reset .` | "Unstaged" alle Dateien aus der Staging Area
+`git checkout .` | Verwirft die Änderungen, die nicht gestagt sind
 `git checkout master` | Checkt den Branch `master` aus
 `git checkout -b branchname` | Legt den Branch `branchname` auf dem aktuellen Commit an und checkt ihn aus
 `git branch -d branchname` | Löscht den Branch `branchname` (Die Commits werden nicht gelöscht, nur das "Label" `branchname`)
