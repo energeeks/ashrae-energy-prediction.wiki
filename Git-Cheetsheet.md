@@ -7,8 +7,9 @@ Befehl | Erklärung
 `git diff --cached` | Zeigt die Änderung, die bereits gestaged sind
 `git add ordnername/dateiname` | Fügt die Datei der Staging Area hinzu, sodass diese mit in den nächsten Commit kommt
 `git add .` | Fügt alle Dateien der Staging Area hinzu, sodass diese mit in den nächsten Commit kommen
-`git checkout ordnername/dateiname` | "Unstaged" die Datei aus der Staging Area
+`git reset ordnername/dateiname` | "Unstaged" die Datei aus der Staging Area
 `git reset .` | "Unstaged" alle Dateien aus der Staging Area
+`git checkout ordnername/dateiname` | Verwirft die Änderungen an der Datei, die nicht gestagt sind
 `git checkout .` | Verwirft die Änderungen, die nicht gestagt sind
 `git checkout master` | Checkt den Branch `master` aus
 `git checkout -b branchname` | Legt den Branch `branchname` auf dem aktuellen Commit an und checkt ihn aus
