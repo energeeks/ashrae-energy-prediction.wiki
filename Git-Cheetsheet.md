@@ -15,7 +15,7 @@ Befehl | Erklärung
 `git checkout -b branchname` | Legt den Branch `branchname` auf dem aktuellen Commit an und checkt ihn aus
 `git branch -d branchname` | Löscht den Branch `branchname` (Die Commits werden nicht gelöscht, nur das "Label" `branchname`)
 `git commit -m "my commit message"` | Erzeugt aus den gestagten Änderungen einen neuen Commit mit der angegebenen Nachricht
-`git commit -am "my commit message"` | Erzeugt aus den gestatten und ungestagten Änderungen einen neuen Commit mit der angegebenen Nachricht (Neu erzeugte Dateien werden dem Commit nicht hinzugefügt)
+`git commit -am "my commit message"` | Erzeugt aus den gestagten und ungestagten Änderungen einen neuen Commit mit der angegebenen Nachricht (Neu erzeugte Dateien werden dem Commit nicht hinzugefügt)
 `git pull` | git fetch + git merge
 `git fetch` | Updated die Informationen über das Remote-Repository
 `git merge` | Merged die bekannten Änderungen des Remote-Repositories in den aktuellen lokalen Branch
