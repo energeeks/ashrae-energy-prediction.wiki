@@ -8,4 +8,15 @@ Impute missing values using **sklearn** \
 [Scikit-learn dokumentation](https://scikit-learn.org/stable/modules/impute.html)
 
 ## Weather dataframe
-* Dataframe consists of 139773 rows and 9 columns (site_id, timestamp, air_temperature, cloud_coverage, dew_temperature, precip_depth_1_hr, sea_level_pressure, wind_direction, wind_speed)
+* Dataframe consists of 139773 rows and 9 columns (site_id, timestamp, air_temperature, cloud_coverage, dew_temperature, precip_depth_1_hr, sea_level_pressure, wind_direction, wind_speed) \
+Missing data per feature: \
+
+Feature | Nr. of missing data
+-------|----------
+air_temperature | 55
+cloud_coverage   |     69173
+dew_temperature   |      113
+precip_depth_1_hr  |   50289
+sea_level_pressure   | 10618
+wind_direction    |     6268
+wind_speed        |      304
