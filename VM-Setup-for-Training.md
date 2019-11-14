@@ -1,4 +1,4 @@
-Using the OpenStack solution at LRZ it is no hassle recreating/adjusting our VMs.
+Using the OpenStack solution at LRZ it is no hassle recreating/adjusting our VMs. If there are any general questions for the setup, have a look at the [Tutorial](https://doku.lrz.de/display/PUBLIC/Create+a+VM) or simply ask me.
 To shorten the time for preparing a fresh instance following steps should be executed:
 
 1. Create kaggle directory (on host machine)
