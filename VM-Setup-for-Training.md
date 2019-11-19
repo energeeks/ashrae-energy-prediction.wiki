@@ -34,3 +34,10 @@ make data
 make features
 ```
 4. Execute .sh and call training methods over `make`
+
+5. If you are using a GPU for Lightgbm you also have to install following dependencies:
+```
+apt-get install cmake libboost-all-dev
+pip3 uninstall lightgbm
+pip3 install lightgbm --install-option=--gpu --install-option="--opencl-include-dir=/usr/local/cuda/include/" --install-option="--opencl-library=/usr/local/cuda/lib64/libOpenCL.so"
+```
