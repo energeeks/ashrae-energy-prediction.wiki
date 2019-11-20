@@ -5,7 +5,7 @@ It is split into a Submission section for training with 100% of training data an
 
 ***
 
-SCORE = 1.13
+SCORE = 1.11
 MODEL = LightGBM 2-Fold
 params = {
     "objective": "regression",
