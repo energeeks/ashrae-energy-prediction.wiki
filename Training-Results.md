@@ -16,6 +16,7 @@ params = {
     "reg_lambda": 2,
     "metric": "rmse"
 }
+TRAINING = 500 rds, no early stopping
 FEATURES = NO OHE/Circular; Dropped: Wind cols, seapressure; 
 
 ***
