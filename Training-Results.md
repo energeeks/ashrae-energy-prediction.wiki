@@ -20,3 +20,19 @@ TRAINING = 2000/500 rds, no early stopping (2k rds better position in lb)
 FEATURES = NO OHE/Circular; Dropped: Wind cols, seapressure; 
 
 ***
+
+SCORE = 1.36
+MODEL = LightGBM BY METER
+params = {
+    "objective": "regression",
+    "boosting": "gbdt",
+    "num_leaves": 40,
+    "learning_rate": 0.05,
+    "feature_fraction": 0.85,
+    "reg_lambda": 2,
+    "metric": "rmse"
+}
+TRAINING = 500 rds, no early stopping
+FEATURES = NO OHE/Circular; Dropped: Wind cols, seapressure; 
+
+***
