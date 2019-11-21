@@ -5,34 +5,40 @@ It is split into a Submission section for training with 100% of training data an
 
 ***
 
-SCORE = 1.11
-MODEL = LightGBM 2-Fold
-params = {
-    "objective": "regression",
-    "boosting": "gbdt",
-    "num_leaves": 40,
-    "learning_rate": 0.05,
-    "feature_fraction": 0.85,
-    "reg_lambda": 2,
-    "metric": "rmse"
-}
-TRAINING = 2000/500 rds, no early stopping (2k rds better position in lb)
-FEATURES = NO OHE/Circular; Dropped: Wind cols, seapressure; 
+* Score: 1.11
+* Model: LightGBM 2-Fold
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse"
+    }
+    ```
+* Training: 2000/500 rds, no early stopping (2k rds better position in lb)
+* Features: NO OHE/Circular; Dropped Wind cols, seapressure; 
 
 ***
 
-SCORE = 1.36
-MODEL = LightGBM BY METER
-params = {
-    "objective": "regression",
-    "boosting": "gbdt",
-    "num_leaves": 40,
-    "learning_rate": 0.05,
-    "feature_fraction": 0.85,
-    "reg_lambda": 2,
-    "metric": "rmse"
-}
-TRAINING = 500 rds, no early stopping
-FEATURES = NO OHE/Circular; Dropped: Wind cols, seapressure; 
+* Score: 1.36
+* Model: LightGBM BY METER
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse"
+    }
+    ```
+* Training: 500 rds, no early stopping
+* Features: NO OHE/Circular; Dropped: Wind cols, seapressure; 
 
 ***
