@@ -19,7 +19,7 @@ It is split into a Submission section for training with 100% of training data an
         "metric": "rmse"
     }
     ```
-* Training: 2000/500 rds, no early stopping (2k rds better position in lb)
+* Training: 500 rds, no early stopping
 * Features: NO OHE/Circular; Dropped Wind cols, seapressure, month; 
 ***
 
