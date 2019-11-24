@@ -26,10 +26,7 @@ KNN from fancyimpute works fine for smaller datasets, but it is not suitable for
 * `KNeighborsRegressor` predicts the target by local interpolation of the targets associated of the nearest neighbors in the training set.
 ### Experiments:
 Experiments are evaluated for 3 repetitions to allow for uncertainty/variance.
-1. Iris dataset from sklearn:\
-![Iris_dataset_experiment](https://github.com/energeeks/ashrae-energy-prediction/blob/master/reports/figures/iris_dataset_nan_exp.png)\
-As we can see median and mean performed the best, with mean being the more stable prediction strategy.
-2. Building_metadata dataset:
+1. Building_metadata dataset:
 
 ## Weather dataframe
 * Dataframe consists of 139773 rows and 9 columns (site_id, timestamp, air_temperature, cloud_coverage, dew_temperature, precip_depth_1_hr, sea_level_pressure, wind_direction, wind_speed) \
