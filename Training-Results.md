@@ -41,6 +41,24 @@ It is split into a Submission section for training with 100% of training data an
 * Features: NO OHE/Circular; Dropped Wind cols, seapressure; 
 
 ***
+* Score: 1.12
+* Model: LightGBM 3-Fold
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse"
+    }
+    ```
+* Training: 1000 rds / 100 early stopping
+* Features: NO OHE/Circular; Dropped Wind cols, seapressure; 
+
+***
 
 * Score: 1.36
 * Model: LightGBM BY METER
