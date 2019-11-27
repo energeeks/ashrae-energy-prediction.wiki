@@ -2,6 +2,24 @@ This page serves for sharing and documenting different training approaches.
 It is split into a Submission section for training with 100% of training data and a CV-section.
 
 # Submission Scores
+***
+
+* Score: 0.99 - LEAKS
+* Model: LightGBM 2-Fold
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse"
+    }
+    ```
+* Training: 500 rds, no early stopping
+* Features: NO OHE/Circular; Dropped Wind cols, seapressure, month;
 
 ***
 
@@ -77,4 +95,22 @@ It is split into a Submission section for training with 100% of training data an
 * Training: 500 rds, no early stopping
 * Features: NO OHE/Circular; Dropped: Wind cols, seapressure; 
 
+***
+
+* Score: 2.61
+* Model: LightGBM 2-Fold - Training per Building
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse"
+    }
+    ```
+* Training: 500 rds, no early stopping
+* Features: NO OHE/Circular; Dropped Wind cols, seapressure, month, site_id, building_id; 
 ***
