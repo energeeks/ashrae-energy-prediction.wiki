@@ -97,6 +97,52 @@ This page serves for sharing and documenting different training approaches.
 
 ***
 
+* Score: 1.30
+* Average Eval Loss: 0.890
+* Average Train Loss: 0.831
+* Commit: e2d9134 (split using weekofyear instead of dayofyear)
+* Model: LightGBM
+* Mode: daywise_cv
+* Training: 500 rds, no early stopping
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse",
+        "verbosity": -1
+    }
+    ```
+
+***
+
+* Score: 1.31
+* Average Eval Loss: 0.878
+* Average Train Loss: 0.845
+* Commit: 3bb1a7a
+* Model: LightGBM
+* Mode: daywise_cv
+* Training: 500 rds, no early stopping
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse",
+        "verbosity": -1
+    }
+    ```
+
+***
+
 * Score: 1.36
 * Model: LightGBM BY METER
 * Parameters:
