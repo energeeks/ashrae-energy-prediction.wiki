@@ -1,7 +1,5 @@
 This page serves for sharing and documenting different training approaches.
-It is split into a Submission section for training with 100% of training data and a CV-section.
 
-# Submission Scores
 ***
 
 * Score: 0.99 - LEAKS
@@ -58,6 +56,7 @@ It is split into a Submission section for training with 100% of training data an
     ```
 * Training: 500 rds, no early stopping
 * Features: NO OHE/Circular; Dropped Wind cols, seapressure, month; 
+
 ***
 
 * Score: 1.11
@@ -78,6 +77,7 @@ It is split into a Submission section for training with 100% of training data an
 * Features: NO OHE/Circular; Dropped Wind cols, seapressure; 
 
 ***
+
 * Score: 1.12
 * Model: LightGBM 3-Fold
 * Parameters:
@@ -132,4 +132,3 @@ It is split into a Submission section for training with 100% of training data an
     ```
 * Training: 500 rds, no early stopping
 * Features: NO OHE/Circular; Dropped Wind cols, seapressure, month, site_id, building_id; 
-***
