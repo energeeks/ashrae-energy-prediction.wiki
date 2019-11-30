@@ -117,6 +117,7 @@ This page serves for sharing and documenting different training approaches.
         "verbosity": -1
     }
     ```
+Output: https://github.com/energeeks/ashrae-energy-prediction/issues/44#issuecomment-557613284
 
 ***
 
@@ -140,6 +141,7 @@ This page serves for sharing and documenting different training approaches.
         "verbosity": -1
     }
     ```
+Output: https://github.com/energeeks/ashrae-energy-prediction/issues/44#issuecomment-557535405
 
 ***
 
