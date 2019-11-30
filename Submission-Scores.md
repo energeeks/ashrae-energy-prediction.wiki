@@ -64,6 +64,30 @@ Output: https://github.com/energeeks/ashrae-energy-prediction/issues/57#issuecom
 
 ***
 
+* Score: 1.09
+* Average Eval Loss: 0.755
+* Average Train Loss: 0.742
+* Commit: 797c0f9
+* Model: LightGBM
+* Mode: daywise_cv (2 folds)
+* Training: 500 rds
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse",
+        "verbosity": -1
+    }
+    ```
+Output: https://github.com/energeeks/ashrae-energy-prediction/issues/44#issuecomment-560031171
+
+***
+
 * Score: 1.10
 * Model: LightGBM 2-Fold
 * Parameters:
