@@ -40,6 +40,30 @@ This page serves for sharing and documenting different training approaches.
 
 ***
 
+* Score: 1.08
+* Average Eval Loss: 0.847
+* Average Train Loss: 0.693
+* Commit: 45a3e80
+* Model: LightGBM
+* Mode: cv (3 folds)
+* Training: 1000 rds
+* Parameters:
+    ```python
+    params = {
+        "objective": "regression",
+        "boosting": "gbdt",
+        "num_leaves": 40,
+        "learning_rate": 0.05,
+        "feature_fraction": 0.85,
+        "reg_lambda": 2,
+        "metric": "rmse",
+        "verbosity": -1
+    }
+    ```
+Output: https://github.com/energeeks/ashrae-energy-prediction/issues/57#issuecomment-560019127
+
+***
+
 * Score: 1.10
 * Model: LightGBM 2-Fold
 * Parameters:
