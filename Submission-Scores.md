@@ -21,6 +21,38 @@ This page serves for sharing and documenting different training approaches.
 
 ***
 
+* Score: 1.07
+* Model: LightGBM 4-Fold
+* Parameters:
+    ```yaml
+lgbm_params:
+  objective: regression
+  boosting: gbdt
+  learning_rate: 0.05
+  bagging_fraction: 0.7604703318859309
+  feature_fraction: 0.9556886502673504
+  min_data_in_leaf: 15
+  min_split_gain: 0.4673249117301946
+  num_leaves: 3480
+  reg_alpha: 3.9145881110580314
+  reg_lambda: 1.2467155815765916
+  reg_lambda: 2
+  metric: rmse
+  verbosity: -1
+
+num_boost_round: 99999
+early_stopping_rounds: 50
+verbose_eval: 50
+splits_for_cv: 4
+
+
+    ```
+* Training: inf rds, 50 rds early stopping
+* Features: NO OHE/Circular; Dropped Wind cols, seapressure, month; results of hyperopt
+
+
+***
+
 * Score: 1.08
 * Model: LightGBM 3-Fold
 * Parameters:
