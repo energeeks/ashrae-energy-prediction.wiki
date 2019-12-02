@@ -54,6 +54,30 @@ splits_for_cv: 4
 ***
 
 * Score: 1.08
+* Model: CatBoost 4-Fold
+* Parameters:
+    ```
+ctb_params:
+  iterations: 99999
+  learning_rate: 0.05
+  reg_lambda: 2
+  loss_function: RMSE
+  task_type: GPU
+
+ctb_early_stopping_rounds: 20
+ctb_verbose_eval: 25
+ctb_splits_for_cv: 4
+
+
+
+    ```
+* Training: inf rds, 20 rds early stopping
+* Features: NO OHE/Circular; Dropped Wind cols, seapressure, month;
+
+
+***
+
+* Score: 1.08
 * Model: LightGBM 3-Fold
 * Parameters:
     ```python
