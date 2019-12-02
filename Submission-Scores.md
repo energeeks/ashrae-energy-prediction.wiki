@@ -24,7 +24,7 @@ This page serves for sharing and documenting different training approaches.
 * Score: 1.07
 * Model: LightGBM 4-Fold
 * Parameters:
-    ```yaml
+    ```
 lgbm_params:
   objective: regression
   boosting: gbdt
