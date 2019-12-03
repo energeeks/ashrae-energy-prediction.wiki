@@ -24,7 +24,7 @@ This page serves for sharing and documenting different training approaches.
 * Score: 1.07
 * Model: LightGBM 4-Fold
 * Parameters:
-    ```
+```yml
 lgbm_params:
   objective: regression
   boosting: gbdt
@@ -44,9 +44,7 @@ num_boost_round: 99999
 early_stopping_rounds: 50
 verbose_eval: 50
 splits_for_cv: 4
-
-
-    ```
+```
 * Training: inf rds, 50 rds early stopping
 * Features: NO OHE/Circular; Dropped Wind cols, seapressure, month; results of hyperopt
 
@@ -56,7 +54,7 @@ splits_for_cv: 4
 * Score: 1.08
 * Model: CatBoost 4-Fold
 * Parameters:
-    ```
+```yml
 ctb_params:
   iterations: 99999
   learning_rate: 0.05
@@ -67,10 +65,7 @@ ctb_params:
 ctb_early_stopping_rounds: 20
 ctb_verbose_eval: 25
 ctb_splits_for_cv: 4
-
-
-
-    ```
+```
 * Training: inf rds, 20 rds early stopping
 * Features: NO OHE/Circular; Dropped Wind cols, seapressure, month;
 
