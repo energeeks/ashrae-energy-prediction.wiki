@@ -20,6 +20,33 @@ This page serves for sharing and documenting different training approaches.
 * Features: NO OHE/Circular; Dropped Wind cols, seapressure, month;
 
 ***
+* Score: 1.06
+* Model: LightGBM 4-Fold
+* Parameters:
+```yml
+lgbm_params:
+  objective: regression
+  boosting: dart
+  learning_rate: 0.05
+  bagging_fraction: 0.9484361954387427
+  feature_fraction: 0.8748759225130817
+  min_data_in_leaf: 30
+  min_split_gain: 0.2335888161661162
+  num_leaves: 3480
+  reg_alpha: 0.2748100019294575
+  reg_lambda: 3.8233940707366925
+  metric: rmse
+  verbosity: -1
+
+num_boost_round: 750
+verbose_eval: 50
+splits_for_cv: 4
+```
+* Training: inf rds, 50 rds early stopping
+* Features: NO OHE/Circular; Dropped Wind cols, seapressure, month; results of hyperopt
+
+
+***
 
 * Score: 1.07
 * Model: LightGBM 4-Fold
@@ -36,7 +63,6 @@ lgbm_params:
   num_leaves: 3480
   reg_alpha: 3.9145881110580314
   reg_lambda: 1.2467155815765916
-  reg_lambda: 2
   metric: rmse
   verbosity: -1
 
