@@ -24,9 +24,6 @@ KNN from fancyimpute works fine for smaller datasets, but it is not suitable for
 * `ExtraTreeRegressor`fits a number of randomised decision trees (a.k.a. extra-trees) on various sub-samples of the dataset and uses averaging to improve the predictive accuracy and control over-fitting.
 * `BayesianRidge` fits a Bayesian ridge model by optimising the regularisation parameters lambda (precision of the weights) and alpha (precision of the noise).
 * `KNeighborsRegressor` predicts the target by local interpolation of the targets associated of the nearest neighbors in the training set.
-### Experiments:
-Experiments are evaluated for 3 repetitions to allow for uncertainty/variance.
-1. Building_metadata dataset:
 
 ## Weather dataframe
 * Dataframe consists of 139773 rows and 9 columns (site_id, timestamp, air_temperature, cloud_coverage, dew_temperature, precip_depth_1_hr, sea_level_pressure, wind_direction, wind_speed) \
