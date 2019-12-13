@@ -161,7 +161,39 @@ Output: https://github.com/energeeks/ashrae-energy-prediction/issues/57#issuecom
         "verbosity": -1
     }
     ```
-Output: https://github.com/energeeks/ashrae-energy-prediction/issues/44#issuecomment-560031171
+* Output: https://github.com/energeeks/ashrae-energy-prediction/issues/44#issuecomment-560031171
+
+***
+
+* Score: 1.10
+* Average Eval Loss: 0.575
+* Average Train Loss: 0.418
+* Commit: 826755b
+* Model: LGBM
+* Mode: daywise_cv
+* With `hourofyear` column
+* Parameters:
+```
+lgbm_params:
+  objective: regression
+  boosting: gbdt
+  learning_rate: 0.05
+  bagging_fraction: 0.7604703318859309
+  feature_fraction: 0.9556886502673504
+  min_data_in_leaf: 15
+  min_split_gain: 0.4673249117301946
+  num_leaves: 3480
+  reg_alpha: 3.9145881110580314
+  reg_lambda: 1.2467155815765916
+  metric: rmse
+  verbosity: -1
+  
+lgbm_num_boost_round: 999999
+lgbm_early_stopping_rounds: 50
+lgbm_verbose_eval: 25
+lgbm_splits_for_cv: 2
+```
+* Output: https://github.com/energeeks/ashrae-energy-prediction/issues/56#issuecomment-565541959
 
 ***
 
